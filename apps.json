@@ -382,6 +382,14 @@
       "key": "757fEs3yQBnuP6bceyair8KWigV7dvyKMh4u2ceuYnBN"
     },
     {
+      "id": "odium",
+      "name": "Odium",
+      "label": "Hate Leaderboard",
+      "what": "live leaderboard of the most hated things; votes cost computing work, not clicks",
+      "group": "tools",
+      "key": "7wnAETEyBGisvfSY5qiRFF7G7inA7ysp2EB5GPCQCz7h"
+    },
+    {
       "id": "liliput",
       "name": "Liliput",
       "label": "Android Launcher",
