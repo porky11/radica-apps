@@ -101,8 +101,8 @@
     {
       "id": "asocial",
       "name": "Asocial",
-      "label": "Games",
-      "what": "browser & HTML5 games, played inside posts",
+      "label": "Games & Media",
+      "what": "games, pictures, videos, music and communities; games also play inside posts",
       "group": "media",
       "key": "BhhLhAiMAcZaSEJ31Zwri59D3F3E112DY6w3J51iLJT9",
       "repo": "https://gitlab.com/porky11/asocial",
